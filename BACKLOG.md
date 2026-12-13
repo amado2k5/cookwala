@@ -85,7 +85,7 @@ professional), `decision` (founder), `good first issue`.
 | S-01 | Hero: the one-liner pairing (D-01) and four audience cards (D-05) | site, decision | waiting |
 | S-02 | Origin story section (D-04) | site, decision | waiting |
 | S-03 | Diagrams: author at a 480-unit viewBox with captions; RTL variants of the horizontal flows; arrowheads on the dry-run diagram on the goals page; wrap the household box text; move hard-coded English out of translated diagrams; diagrams that are still missing: the sensor ladder in detail, event-log checkpoints, the certification path | site | partly done (home diagram is vertical and captioned) |
-| S-04 | Recipe pages: hreflang only for languages with a static page; `lastmod` in the sitemap; consider `noindex` on machine-translated V0 pages; split the sitemap | site | open |
+| S-04 | Recipe pages: hreflang only for languages with a static page; `lastmod` in the sitemap; split the sitemap | site | open |
 | S-05 | Publish or delete the 18 translated-but-unbuilt document languages in `docs/i18n/`; fail the build when a shipped fragment contains untranslated English sentences; translate page titles; fix the French safety vocabulary (rappel, enveloppe, échelle) | site | open |
 | S-06 | Tap targets at least 24 px; favicon, apple-touch-icon and manifest; a simpler mark below 32 px | site | open, good first issue |
 | S-07 | Home URL should not be rewritten with default query parameters on load; the playground should say when it falls back from an unknown device id | site | open, good first issue |
